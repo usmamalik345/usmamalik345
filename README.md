@@ -28,7 +28,7 @@ At Onlinx I also build and maintain a production point of sale and inventory pla
 
 - **6,291 decisions/s** at p99 31.9 ms across 3 instances
 - Kubernetes rollout restart of 6 pods under load with **0 failed requests**
-- Agent guard held out detection of 22.5% at 0% false positives, reported as is
+- Agent guard held out block recall of 39 of 40 (it was 9 of 40 before three new phrase groups) with 0 of 40 benign prompts blocked, and 2 of 60 on the public deepset set, reported as is
 
 **Stack:** Node and Python SDKs, Express middleware, FastAPI dependency, Redis, Postgres, Prometheus, OpenTelemetry, Docker Compose, Helm chart
 
