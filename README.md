@@ -23,6 +23,12 @@ At Onlinx I also build and maintain a production point of sale and inventory pla
 1. [agent-receptionist](https://github.com/usmamalik345/agent-receptionist): multi tenant voice and chat agent with cited answers and refusals. [Demo](https://agent-receptionist.vercel.app/), architecture and eval table in the README.
 2. [bleedstop](https://github.com/usmamalik345/bleedstop): decides ALLOW, LIMIT, CHALLENGE or DENY before an app spends money. Results files in the repo.
 3. [agent-evals-starter](https://github.com/usmamalik345/agent-evals-starter): a small eval runner you can rerun.
+4. [firmops-agent](https://github.com/usmamalik345/firmops-agent): multi-role practice-management AI agent with server-enforced RBAC, hybrid RAG, SQL analytics, MCP server, and red-team evals.
+5. [rag-chunk-bench](https://github.com/usmamalik345/rag-chunk-bench): zero-dependency Python benchmark for RAG chunking strategies ([write-up](https://osamamalik.me/blog/rag-chunking-strategy-benchmark.html)).
+6. [mcp-tool-latency-bench](https://github.com/usmamalik345/mcp-tool-latency-bench): stdio JSON-RPC tool-call latency CLI benchmark ([write-up](https://osamamalik.me/blog/mcp-tool-latency-benchmark.html)).
+
+
+
 
 Merged open source fixes: [Pipecat #5760](https://github.com/pipecat-ai/pipecat/pull/5760), [Genkit #6346](https://github.com/genkit-ai/genkit/pull/6346), [Strands Agents #4313](https://github.com/strands-agents/harness-sdk/pull/4313).
 
